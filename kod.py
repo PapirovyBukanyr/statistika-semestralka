@@ -474,22 +474,6 @@ add_text_page(pp, "Závěr a interpretace (automatické shrnutí)", summary_para
 pp.close()
 print(f"Hotovo. PDF report uložen jako {REPORT_PDF}. Další výstupy v složce '{OUTPUT_DIR}'.")
 
-# -----------------------
-# DOPLŇUJÍCÍ POKYNY PRO STUDENTA (do textu projektu vložte tyto body)
-# -----------------------
-instructions = """
-Doplňující pokyny (doporučeno uvést v textu projektu):
-- Na první straně uveďte název, vaše jméno a identifikační číslo.
-- Popište, které proměnné považujete za kategorické a jak byly zakódovány (reference level).
-- Pečlivě komentujte splnění předpokladů lineární regrese: linearita, homoskedasticita, nezávislost reziduí, normalita.
-- Pokud jste použili automatický výběr proměnných (forward/backward), uveďte přesnou metodu (kritérium) a proč.
-- Uveďte významnost výsledků, interpretuje koeficienty v praktickém kontextu (např. o kolik se změní expected exam_score při x jednotkách změny study_hours_per_day).
-- Přidejte diskusi o možném vlivu odlehlých měření a multikolinearitě (možnost VIF).
-- Uveďte, že byl použit software Python (verze) a knihovny: pandas, numpy, statsmodels, seaborn, matplotlib, scipy.
-"""
-with open(os.path.join(OUTPUT_DIR, 'instructions_for_report.txt'), 'w') as f:
-    f.write(instructions)
-
 # Volitelně: spočítáme VIF pro numerické proměnné (kontrola multikolinearity)
 from statsmodels.stats.outliers_influence import variance_inflation_factor
 # Pro VIF potřebujeme návrhovou matici bez konstanty
