@@ -1,0 +1,1 @@
+ShapiroResult(statistic=0.9934630263853858, pvalue=0.5230167138491102)

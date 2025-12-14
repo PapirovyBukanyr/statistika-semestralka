@@ -1,0 +1,201 @@
+exam_score;age;gender;study_hours_per_day;social_media_hours;netflix_hours;part_time_job;attendance_percentage;sleep_hours;exercise_frequency;parental_education_level
+58,2;24;Male;1,6;0,8;3,2;Yes;63;8;3;High School
+74;21;Male;3,1;5;1;No;97,5;6,5;6;High School
+98,5;24;Female;6,1;1,9;0,2;No;97,6;5,9;6;Bachelor
+94,7;21;Male;4,5;3,4;3,3;Yes;93,1;7,1;6;High School
+29,9;22;Female;0;2;2,5;No;82;3,7;4;Bachelor
+72,2;19;Male;4,5;4,9;0,8;No;80,2;6,2;1;Bachelor
+69,6;21;Female;3,6;2,3;2,9;No;100;4,6;2;Master
+78,4;24;Male;4,4;1,8;0,7;No;74;7,8;4;High School
+57,6;20;Other;3,2;3,2;5;No;100;6,7;5;High School
+47,1;23;Male;1,6;3,3;3,5;Yes;73;8,1;6;High School
+97,7;18;Female;7,4;3,6;3,9;No;83,6;5,5;3;High School
+66,7;20;Male;3,5;3;2,7;No;70,6;5,4;5;High School
+73,7;19;Male;4,5;6;2,2;Yes;95,3;7,6;3;High School
+100;23;Female;5,9;4,6;0,9;No;96,9;5,4;4;Bachelor
+84,6;22;Female;5,6;2,2;1,6;No;65,2;8,3;0;Master
+96,8;20;Male;6;2,2;2,8;Yes;83,1;7,6;0;Bachelor
+41,7;19;Male;1,4;2;3,5;No;87,7;6,3;1;Bachelor
+50,4;20;Male;2,1;1,2;3,1;No;88,8;7,5;4;Master
+59,8;20;Male;3,7;3,1;3,4;Yes;83,7;5,5;1;High School
+67,9;17;Female;2,7;3,6;0,9;No;86,9;7,2;2;High School
+84,6;22;Female;5,6;2,2;1,6;No;65,2;8,3;0;Master
+89,7;23;Male;5,6;4,6;1,1;No;85,4;5,4;5;None
+100;22;Female;6,2;3,5;2,3;No;94,5;8,2;5;Bachelor
+98,7;22;Male;4,9;1,9;2,5;No;90,9;6;3;Bachelor
+61,6;23;Female;2,9;2,8;0,5;No;88,2;3,8;5;None
+56,1;21;Female;3,2;3,7;1,2;No;59,9;6;6;High School
+83,2;23;Male;5,1;1,5;0,8;No;81;5,5;6;None
+51,5;19;Male;1,9;0,7;0;No;81,7;5,8;1;Master
+82,6;23;Male;5,5;2,7;3,2;Yes;91,9;7,3;6;High School
+91,7;23;Female;4,6;1,2;0;No;63,1;6,4;3;None
+67,4;18;Female;4,2;3,8;3,4;Yes;84,8;5,4;2;High School
+51,8;24;Male;2,3;3;4,6;No;67,5;6,6;3;Bachelor
+70,8;18;Female;3,8;2,9;4,1;Yes;68,7;9,1;4;Master
+64,7;17;Male;3,1;4,2;0,8;No;69,4;7;6;Bachelor
+74,2;17;Female;3,9;2,4;1,7;Yes;91;7,5;4;Master
+72,6;21;Female;4,3;1;2;Yes;77,7;4,6;0;Bachelor
+76,8;17;Female;4,4;2,4;1,7;No;78,5;5,9;0;Bachelor
+77,4;24;Male;4,3;2,3;1,2;No;68,3;6,1;5;High School
+65,6;23;Male;2,2;1,6;2;Yes;85,3;6,5;5;High School
+70,8;18;Female;3,8;2,9;4,1;Yes;68,7;9,1;4;Master
+60,4;24;Male;3,5;1,3;2,1;No;79,9;7,3;0;Bachelor
+88;20;Female;4,8;0,8;0;No;81,2;8,1;5;High School
+66,1;21;Male;3,3;2,7;1,9;No;98,2;8,3;3;Bachelor
+53,2;24;Female;2;3,5;2,6;No;76,5;4,8;6;Master
+71,4;19;Male;4,3;1,1;2;No;78,9;7,5;4;Master
+74;17;Female;3,5;2,6;3,2;Yes;84,8;7,5;5;Bachelor
+71,8;18;Female;4,6;3,4;2;No;77,5;7,9;0;Bachelor
+75,7;24;Female;3,7;1,7;2,3;Yes;57,6;6,2;0;Master
+70,4;17;Female;3,2;3,2;0,8;No;98,6;7,3;0;High School
+70,1;20;Male;3,3;1,6;1,9;No;93,2;4,5;6;Master
+58,6;17;Female;3,2;2,8;4,3;No;86,1;7,7;4;High School
+75,4;24;Female;4,2;3,6;1,8;Yes;100;6,1;3;None
+100;22;Female;5,8;1;2,4;No;97,9;6,1;4;None
+78,5;20;Other;4,6;2,2;2,6;No;68,8;5,7;6;Bachelor
+80,8;20;Female;3,7;1,7;1,7;No;73,7;7;3;Master
+100;22;Male;6,8;3,7;1,8;No;72,3;7,5;6;Master
+66,5;21;Male;4;1,7;2;No;78,1;5,7;3;High School
+84,8;18;Male;4,6;3,9;0;No;83,6;9,7;3;High School
+50,1;19;Male;0;1,4;0;No;81,5;6,7;5;High School
+63,4;20;Female;4,8;4,3;2,1;No;80,6;4,7;5;High School
+94,2;18;Female;4,9;0;2,1;Yes;95,1;5;3;Bachelor
+54,7;19;Male;2,3;2,1;1,8;No;77,2;5;5;High School
+63,9;18;Male;2,7;3,7;2,3;No;86,7;7;5;High School
+71,5;22;Female;3,1;4,7;0,4;No;79,5;6,2;4;Master
+100;23;Female;5,9;4,6;0,9;No;96,9;5,4;4;Bachelor
+67,7;18;Female;3,3;1,9;1,3;No;100;7;0;Bachelor
+41,7;17;Male;1,7;3,4;3,9;Yes;97;6,6;3;High School
+53,5;19;Male;1,7;2,6;2,6;No;77,6;7;4;Bachelor
+83,7;17;Male;4,5;1,4;1,5;No;75;8;2;Master
+100;20;Female;6,6;3,2;2,1;No;86,5;9,3;5;Master
+45,4;20;Male;1,5;4,6;0,7;Yes;82,6;7;1;Bachelor
+61,6;17;Female;3,3;2,6;3,7;No;71;5,7;6;High School
+91,3;24;Male;5,6;1,4;3,1;No;85,8;6,1;0;Master
+52,2;17;Male;2,7;2,5;1,4;No;95,9;6,6;6;Master
+45,9;23;Male;2,9;3,6;1,2;No;82,9;6,2;1;High School
+60,1;21;Female;2,5;1,9;3,2;Yes;83,2;6,5;5;Master
+53,9;18;Male;2,6;2,9;1,1;Yes;73;5,8;5;Bachelor
+51,5;19;Male;1,9;0,7;0;No;81,7;5,8;1;Master
+84,5;21;Female;4,4;0,3;2,1;No;100;5,5;4;Bachelor
+76;21;Other;4,3;2,2;2,3;No;71,8;7,6;2;High School
+66,4;19;Female;5;4,4;0,5;No;90,9;4,9;3;Master
+49,2;23;Female;1,1;2,4;1,8;No;83,9;7,7;5;High School
+68,5;20;Female;2,5;1,9;1,6;No;93,6;7;4;Bachelor
+91,7;23;Female;4,6;1,2;0;No;63,1;6,4;3;None
+93,1;19;Male;5,3;2,2;1,7;No;92;5,2;2;High School
+71,2;20;Male;2,7;1,9;2,3;No;71,6;7,7;3;High School
+57,2;20;Female;2,7;1,4;0,4;No;82,6;7,8;1;Bachelor
+59;19;Male;2,9;3;3,1;No;70,9;5,4;5;Master
+67,4;19;Female;2,4;2,9;1,7;No;88,8;5,8;1;Bachelor
+51,5;19;Male;3;4,5;0,9;No;59,7;7,1;1;Master
+50,1;19;Male;0;1,4;0;No;81,5;6,7;5;High School
+89,3;24;Male;5,1;1,5;3,2;No;78,6;7;5;High School
+81;20;Female;5,3;2,7;2,4;Yes;85,8;5,4;4;High School
+59,9;24;Female;4,5;3,2;3,3;Yes;70;6,3;0;High School
+70,6;21;Female;3,7;0,6;1,3;No;75,6;7,5;2;Master
+82,7;24;Female;5,6;3,2;1;No;62,5;6,6;4;Bachelor
+67,7;18;Female;3,3;1,9;1,3;No;100;7;0;Bachelor
+83,1;17;Male;4,7;1,2;1,8;No;81,6;6;1;Master
+51,1;17;Male;3,1;1,7;2,9;Yes;71,5;5,6;0;Bachelor
+69,3;20;Male;2,6;2,3;0,9;No;80,1;7;0;Master
+42,6;19;Male;1,1;2;3,3;No;74,9;7,4;3;Bachelor
+65,5;22;Female;3,9;1,8;3,9;No;99,1;6,9;1;Master
+100;21;Female;6,6;2,2;2,7;No;73;6,4;2;Bachelor
+61,5;20;Male;2,1;4,9;1,1;No;92;8;3;High School
+56,1;21;Female;3,2;3,7;1,2;No;59,9;6;6;High School
+75,4;21;Male;5;2,3;0,2;No;78,9;6,8;6;Bachelor
+76,6;24;Male;4,8;3,2;1,6;No;92,6;7,4;4;Bachelor
+68,4;19;Female;2,1;0,8;2;No;85,9;7,3;6;Master
+77,2;20;Female;3,6;1,1;0,3;Yes;83,5;6,2;4;High School
+82,3;22;Male;3,3;0,4;0,8;No;83,3;9,1;6;High School
+74,9;21;Female;3,3;1,4;1;No;96,8;6,2;0;Bachelor
+45,3;19;Male;1,8;2,5;2,4;No;71,1;7,5;1;High School
+65;17;Female;2,5;1,7;4,1;No;91,1;7,6;5;None
+55,4;19;Female;3,3;2,5;2,1;No;63,8;5,5;1;High School
+78,5;20;Female;3,6;1,4;0,8;No;73;5,3;4;High School
+100;23;Male;6;2,9;2,1;Yes;98,9;6,4;0;None
+69,2;21;Female;3,7;3,3;2,6;Yes;100;7,5;5;None
+70,9;23;Female;1,8;1,1;0,6;Yes;95,8;7,7;6;Bachelor
+56,4;21;Other;3,3;4,3;3,9;No;90,4;6,4;0;High School
+50,2;22;Male;1,7;2,9;2;No;97,5;6;0;High School
+70,7;21;Other;4,2;2,4;4,3;No;80,1;5,5;0;Master
+71,4;22;Female;5,9;3,5;0,4;No;89;4,9;1;None
+93,2;23;Male;4,3;3;1,5;No;100;7,5;5;None
+71,7;17;Female;2;2,7;2;No;91,9;6,7;6;High School
+52,5;24;Male;2,5;2,6;1,4;No;100;6,2;0;Master
+100;23;Female;5,7;0,9;1,2;No;89,2;5,8;5;Bachelor
+60,1;24;Male;4,6;1,8;1,6;No;89,3;5,3;0;High School
+67,1;18;Female;3,3;2,1;2,3;No;61,2;7,3;6;High School
+87,1;18;Female;5,2;3;3,3;No;76;4,6;3;None
+64,2;24;Male;4,2;3;2,1;No;73;6,5;4;Bachelor
+67,7;24;Male;3,5;1,6;2,2;No;69,9;9,3;0;Bachelor
+73,8;20;Female;4,5;4,6;2;No;87,9;6,5;2;Bachelor
+58,1;19;Female;3,8;1,7;3,8;No;90,2;5,3;2;High School
+88;17;Female;4,3;2,2;1,6;No;71,6;9,4;5;Bachelor
+74;21;Male;3,1;5;1;No;97,5;6,5;6;High School
+59,2;18;Male;4,3;3,4;0,9;No;83,3;5,7;1;Master
+77,9;23;Female;5,4;3,1;3,1;No;79;4,2;1;Bachelor
+58,6;20;Male;1,6;1,8;0;No;98,8;6,4;3;Bachelor
+71,8;18;Female;4,6;3,4;2;No;77,5;7,9;0;Bachelor
+76,1;23;Male;3,2;3,8;2,3;No;100;5,1;3;Bachelor
+81,3;23;Male;4,6;0,9;1,9;No;86;4,8;4;Master
+68,6;23;Male;3,2;1,7;2,1;No;80,8;5,2;3;High School
+71,1;21;Male;4,5;1,7;0,4;No;86,1;7,8;4;Bachelor
+83,1;17;Male;4,7;1,2;1,8;No;81,6;6;1;Master
+99;24;Female;5,8;1,3;2,2;Yes;89,1;7,9;5;High School
+67;20;Female;3,3;4,3;0,4;Yes;89,3;4,8;1;High School
+65,7;24;Female;4,3;0,9;3,2;No;62,8;7,1;0;Bachelor
+61;20;Male;3,6;2,6;2,2;No;72,6;3,3;1;High School
+93,9;17;Female;4,2;2;0,4;No;88,6;5,4;2;Master
+72,2;19;Male;4,5;4,9;0,8;No;80,2;6,2;1;Bachelor
+66,8;24;Female;2,3;1,1;1,8;Yes;79,4;6,6;3;Master
+80,8;22;Male;4,1;1,1;1,9;No;82,3;7,5;1;None
+32,9;17;Male;0;2,6;1,6;No;82,4;7,4;5;High School
+96,6;21;Male;6,6;2,6;1,5;No;84,7;7,9;1;Master
+71,9;20;Male;3,3;2,8;1,4;Yes;71,2;6,5;5;Bachelor
+37,4;21;Male;1,7;1,2;3,2;No;76,9;5,8;4;High School
+85,9;24;Female;4,2;2,4;1,5;No;83,2;5,1;3;Bachelor
+42,4;18;Male;0,7;3,4;1,4;Yes;81,6;6,1;1;High School
+68,4;21;Female;3,9;2,4;1,8;No;100;6,2;2;High School
+45,2;19;Female;2;0,8;2,6;No;95,8;6;0;High School
+91,7;23;Female;4,6;1,2;0;No;63,1;6,4;3;None
+42,2;21;Male;1,3;0,4;2,3;Yes;69,2;5,5;1;High School
+51,8;24;Male;2,3;3;4,6;No;67,5;6,6;3;Bachelor
+80,3;19;Male;4,7;3,2;3,1;Yes;70,3;7,6;5;Bachelor
+100;18;Male;5,8;2,6;0,9;Yes;70;7,1;6;High School
+72,9;24;Male;3,3;1,4;0,4;No;75,2;6,5;0;Bachelor
+82,7;20;Female;3,7;1,2;3,3;No;88,5;7,7;5;None
+74,9;21;Female;3,3;1,4;1;No;96,8;6,2;0;Bachelor
+80,6;17;Female;5,2;4;2,4;No;98,9;6,2;1;High School
+85;18;Other;3,5;1,8;1,9;No;85,8;6,6;0;High School
+71,7;17;Female;2;2,7;2;No;91,9;6,7;6;High School
+58,3;24;Female;3,8;3,3;1,9;No;72,8;6,9;3;Bachelor
+48,3;22;Male;1,1;1,9;1,7;No;92,3;7,6;4;Master
+82,5;19;Female;3;0,1;1,9;No;86,1;7,7;6;High School
+81,1;23;Male;3,3;2,9;2,3;Yes;89,6;8,3;2;High School
+42,3;18;Female;1,5;3,9;2,7;No;78,5;8;0;High School
+81,7;19;Male;3,2;1,2;1,2;No;78,6;6,6;2;High School
+68,7;22;Female;3,9;1,6;0,7;Yes;86;4,6;5;Master
+74,2;19;Male;5,3;2,7;4,3;No;90,5;6,9;1;Bachelor
+84,6;21;Female;4,2;2;3,5;No;88;6,5;5;High School
+45,5;24;Male;2,6;2,3;1,7;No;85,6;5,7;1;Bachelor
+84,1;23;Male;5,3;2,9;0,9;No;91,6;5;4;High School
+47,4;24;Female;2,8;2,2;2,7;No;87,5;5,9;0;None
+84,9;17;Female;4,3;1,3;0;No;82,7;4,9;1;High School
+41,7;21;Female;1,9;3,2;1,2;No;75,9;6;6;Bachelor
+52,6;22;Female;1,4;2,1;2,8;No;90,6;8,4;3;Bachelor
+43,5;24;Female;1,6;3,1;2,8;No;82,7;7,8;0;Bachelor
+75,4;21;Male;3,3;2;2,1;No;87,7;6,8;1;Bachelor
+77,1;17;Male;3,4;0,1;0,6;No;77,7;7,9;1;High School
+98,3;23;Female;6,1;1,8;0,5;No;82,9;6,1;6;Bachelor
+100;19;Male;6,3;1,5;0;No;83,3;7,3;5;Bachelor
+80,9;17;Male;3,8;0,9;1;No;85,6;5,9;5;Bachelor
+75,4;17;Male;3,2;2,6;2,8;No;100;7,1;1;High School
+61;22;Female;3;4,7;1,9;No;80,3;5,6;0;High School
+82,6;23;Male;5,5;2,7;3,2;Yes;91,9;7,3;6;High School
+86,9;19;Female;2,7;2,8;1,4;Yes;92,2;10;3;High School
+59,3;22;Male;2,7;4,7;1,7;Yes;67,5;5,7;2;Master
+40,7;19;Female;2,8;3,1;4,5;No;95,9;6,3;2;None
+49,2;23;Female;1,1;2,4;1,8;No;83,9;7,7;5;High School
+80,6;17;Female;5,2;4;2,4;No;98,9;6,2;1;High School
